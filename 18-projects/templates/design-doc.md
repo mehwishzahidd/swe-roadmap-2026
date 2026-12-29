@@ -11,7 +11,7 @@
 | Date | `<YYYY-MM-DD>` |
 | Milestone | `<M2 — Idempotent orders + concurrent reservations>` |
 | GitHub milestone / issues | `<link>` |
-| Related ADRs | `<ADR-003, ADR-004>` — see [decision log](#13-decision-log) |
+| Related ADRs | `<ADR-003, ADR-004>` — see [decision log](#14-decision-log) |
 | Spec reference | `<roadmap 18-projects/<project>/milestones.md#m2>` |
 
 ---

@@ -5,7 +5,7 @@
 > hides all of that behind references and a garbage collector. A few hours of C++ makes
 > those Java answers ([../01-java/06-memory-jvm.md](../01-java/06-memory-jvm.md)) concrete.
 >
-> **Why it's capped:** C++ priority is LOW ([ROADMAP §2.4](../ROADMAP.md#24-weighting-fixed)). Coding
+> **Why it's capped:** C++ priority is LOW ([ROADMAP §2.2](../ROADMAP.md#22-what-gets-the-most-time)). Coding
 > interviews and OAs are in **Python**; backend/project/résumé interviews are in **Java**. C++ is
 > neither a DSA language nor a project language here. It sits in Week 21 (FlagForge M2, a lighter
 > learning week). Stop when the checklist is done.

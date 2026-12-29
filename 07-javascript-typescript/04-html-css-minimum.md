@@ -1,6 +1,6 @@
 # 04 — HTML & CSS: The Minimum
 
-> **≈ 3 hours total. Deliberately minimal** (see [ROADMAP §2.4](../ROADMAP.md#24-weighting-fixed)). Weeks 6–7.
+> **≈ 3 hours total. Deliberately minimal** (see [ROADMAP §2.2](../ROADMAP.md#22-what-gets-the-most-time)). Weeks 6–7.
 > Target: build FlowGrid's login form, inventory table, pick/pack board columns and warehouse tiles — readable,
 > accessible, no framework. You are not becoming a CSS specialist.
 

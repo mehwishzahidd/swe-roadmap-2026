@@ -10,7 +10,7 @@
 
 Contents: [Basic](#basic) · [Intermediate](#intermediate) · [Advanced](#advanced) ·
 [Deep-dive drill-downs](#deep-dive-drill-downs) · [System design](#system-design-questions) ·
-[Troubleshooting](#troubleshooting-scenarios) · [Talk outlines](#talk-outlines)
+[Troubleshooting](#troubleshooting-scenarios-answer-with-a-method-then-a-hypothesis) · [Talk outlines](#talk-outlines)
 
 ---
 

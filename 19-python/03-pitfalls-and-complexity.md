@@ -4,7 +4,7 @@
 > Time: 4–5 h in Week 2 (Day 4). Re-read before every checkpoint and OA simulation.
 > Every demo below is runnable: paste into `python3 -i` and predict first. Table version: [`PYTHON_INTERVIEW_CHEATSHEET.md`](../PYTHON_INTERVIEW_CHEATSHEET.md) §6–§7.
 
-**Contents:** [Object model](#1-object-model-names-references-mutability-identity) · [Copy semantics](#2-copy-semantics) · [Pitfalls with demos](#3-pitfalls-with-runnable-demos-and-fixes) · [Complexity table](#4-complexity-table-of-built-ins) · [CPython notes](#5-cpython-notes) · [Memory/time trade-offs](#6-memory--time-trade-offs) · [Self-test](#7-25-question-self-test)
+**Contents:** [Object model](#1-object-model-names-references-mutability-identity) · [Copy semantics](#2-copy-semantics) · [Pitfalls with demos](#3-pitfalls-with-runnable-demos-and-fixes) · [Complexity table](#4-complexity-table-of-built-ins) · [CPython notes](#5-cpython-notes-interview-level) · [Memory/time trade-offs](#6-memory--time-trade-offs) · [Self-test](#7-25-question-self-test)
 
 ---
 

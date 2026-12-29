@@ -278,7 +278,7 @@ Rules:
 - ~~"Led development of an enterprise inventory system for a logistics company."~~ — it was a solo portfolio project; "led" and "for a company" are lies.
 - ~~"Production-grade CI/CD system used by developers."~~ — no users; say "demo deployment".
 - ~~"Achieved 99.99% uptime on AWS."~~ — unmonitored for that duration; unmeasurable.
-- ~~"Implemented Kafka, Kubernetes and gRPC."~~ — not in any project (ROADMAP §2.4: no Kafka, no Kubernetes).
+- ~~"Implemented Kafka, Kubernetes and gRPC."~~ — not in any project (ROADMAP §2.2: no Kafka, no Kubernetes).
 - ~~"Optimised database queries for maximum performance."~~ — no problem, no number, no test.
 
 ---

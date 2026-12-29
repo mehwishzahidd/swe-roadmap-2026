@@ -231,4 +231,4 @@ Interviewers may say "share your screen and show me". Before any interview:
 | 25 | Full loop: a mock interviewer picks a project and drills for 20 minutes |
 | 26 | Weakest project again; update scripts after each real interview |
 
-Scoring (1–4 each): clarity of the 30 s version · diagram accuracy · depth on the hardest problem · honesty/precision on numbers · handling "I don't know". Log in [`../trackers/interview-tracker.md`](../trackers/interview-tracker.md#project-deep-dive-practice).
+Scoring (1–4 each): clarity of the 30 s version · diagram accuracy · depth on the hardest problem · honesty/precision on numbers · handling "I don't know". Log in [`../trackers/interview-tracker.md`](../trackers/interview-tracker.md#project-deep-dive-practice-track-b).

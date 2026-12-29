@@ -9,10 +9,10 @@
 | Milestone | Week | Tag | Theme |
 |---|---|---|---|
 | [M1](#m1--ledger-core-week-9) | 9 | — | Ledger core: accounts, immutable entries, journals, balances, deposits/withdrawals, auth |
-| [M2](#m2--idempotent-concurrent-transfers-week-10) | 10 | `v0.5` MVP | Idempotency store, ordered locking transfers, isolation experiments, the $500/$400/$400 test |
+| [M2](#m2--idempotent-concurrent-transfers-week-10--mvp-v05) | 10 | `v0.5` MVP | Idempotency store, ordered locking transfers, isolation experiments, the $500/$400/$400 test |
 | [M3](#m3--states-reversals-history-audit-outbox-week-11) | 11 | — | State machine, compensating reversals/refunds, payment requests, cursor history, audit, outbox |
-| [M4](#m4--reconciliation-failure-injection-invariants-week-12) | 12 | — | Reconciliation, fault-injection hook, crash/retry tests, invariant suite, Python independent verifier, throughput |
-| [M5](#m5--deploy-docs-advanced-week-13) | 13 | `v1.0` / `v1.1` | AWS deploy, docs, scheduled payments, risk rules |
+| [M4](#m4--reconciliation-failure-injection-invariants-week-12--cp-12) | 12 | — | Reconciliation, fault-injection hook, crash/retry tests, invariant suite, Python independent verifier, throughput |
+| [M5](#m5--deploy-docs-advanced-week-13--v10-then-v11) | 13 | `v1.0` / `v1.1` | AWS deploy, docs, scheduled payments, risk rules |
 
 Conventions used below: **FR-n / NFR-n** refer to [`README.md`](./README.md) §4–5; hour
 estimates are for the project block only; `- [ ]` lists are meant to be copied into GitHub issues.

@@ -258,7 +258,7 @@ Legend — **Type:** docs · book · video · practice · reference · tool. **C
 - Random Medium/blog tutorials for Spring Security or Docker — they are frequently outdated
   (Spring Security 5 vs 6, Compose v1 vs v2).
 - Multiple DSA platforms at once. NeetCode + LeetCode is enough.
-- Kubernetes, Kafka, microservices frameworks — out of scope by design (ROADMAP §2.4).
+- Kubernetes, Kafka, microservices frameworks — out of scope by design (ROADMAP §2.2).
 - Any resource that would replace building the projects.
 
 When a resource you love is missing here, ask: which week, which milestone, which artefact?

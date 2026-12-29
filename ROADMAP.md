@@ -14,7 +14,7 @@
 ## Contents
 
 1. [Learning philosophy](#1-learning-philosophy)
-2. [Structure review — what was changed and why](#2-structure-review)
+2. [How the repo fits together](#2-how-the-repo-fits-together)
 3. [Time allocation](#3-time-allocation)
 4. [The six phases](#4-the-six-phases)
 5. [Week-by-week master table](#5-week-by-week-master-table)
@@ -58,45 +58,13 @@ environment, setup, load and methodology recorded) may ever become résumé bull
 
 ---
 
-## 2. Structure review
+## 2. How the repo fits together
 
-The structure was audited for missing prerequisites, duplication, ordering, mis-weighted
-technologies and gaps against real interview expectations. Findings and fixes:
+### 2.1 Which file to open
 
-### 2.1 Prerequisite ordering (fixed)
+Some topics appear in two places on purpose. This is what each one is for:
 
-| Gap | Why it matters | Fix |
-|---|---|---|
-| **FlowGrid starts Week 4** but needs Spring Boot, JPA, Postgres, auth, Docker, React, AWS and CI within five weeks | Teaching all of that up front would delay the project by two months | Everything is taught **just-in-time inside the FlowGrid weeks** (§6). Week 3 delivers a running Spring Boot REST endpoint so Week 4 starts on the domain, not on "hello world". |
-| **HTTP / networking before Spring Boot** | Controllers, status codes, CORS and TLS make no sense without knowing what a request is | HTTP fundamentals in **Week 3**, before the first controller |
-| **Command line before Git/Maven/Java** | All three are driven from a terminal | Shell basics on Day 1 of **Week 1**; Linux gets its deep treatment in Week 14, when ForgeCI needs processes, signals and Docker internals |
-| **JUnit from the start** | Untested code in Weeks 1–3 produces bad habits and an untested FlowGrid | JUnit 5 in **Week 2**; Mockito, Spring slices and Testcontainers in **Weeks 4–5** because FlowGrid's concurrency test requires a real Postgres |
-| **Maven before Spring Boot** | `pom.xml`, lifecycle and dependency scopes underpin every project | Maven in **Week 2** |
-| **SQL before JPA** | JPA first hides SQL and produces N+1 disasters | SQL fundamentals in **Week 3**, joins/transactions/indexes in **Weeks 4–6** alongside JPA, so every entity mapping is seen against the SQL it generates |
-| **Java memory model + threads before FlowGrid's concurrency milestone** | Race conditions and locks must be understood before reservations are built | Memory model + thread basics in **Week 5** (first concurrency test); deep Java concurrency in **Week 15** for ForgeCI's worker pool |
-| **Recursion before trees/backtracking/DP** | Every tree, DFS, backtracking and DP problem is recursion | Recursion block in **Week 8**, before trees |
-| **JavaScript → TypeScript → React** | Skipping JS produces cargo-cult React | **JS in Week 6, TS + React in Week 7**, used for FlowGrid's dashboard in Week 7 |
-| **Docker in two doses** | Postgres must run in Week 4; Docker *internals* only matter for ForgeCI | Minimal Compose in **Week 4**; Dockerfiles/multi-stage in **Week 5**; images, layers, networking, Docker Engine API in **Week 14** |
-| **AWS before the first deployment** | FlowGrid deploys in Week 8 | IAM/EC2/RDS/S3/CloudWatch in **Weeks 7–8**; deployment repeats for every project so the skill compounds |
-| **CI early** | Every project should run `mvn verify` on every push from its first PR | Basic GitHub Actions in **Week 4**; full pipelines (image build, deploy) in Week 8 and Week 18 |
-
-### 2.2 Missing topics (added)
-
-| Missing | Added as |
-|---|---|
-| Python as a first-class interview language and project tooling language | [`19-python/`](./19-python/) — core (W1), interview toolkit + pitfalls (W2), testing/scripting (W3), used every week for DSA and for each project's Python component; [`PYTHON_INTERVIEW_CHEATSHEET.md`](./PYTHON_INTERVIEW_CHEATSHEET.md) |
-| C++ | [`20-cpp-basics/`](./20-cpp-basics/) (Week 21, ≈4 h) |
-| Reading unfamiliar codebases / debugging existing apps | [`21-debugging-code-reading/`](./21-debugging-code-reading/) — a buggy Maven project with failing tests, drills from Week 13, OA simulations from Week 17 |
-| Database migrations, pagination, idempotency, optimistic/pessimistic locking, outbox, reliable queues | Inside project milestones where they are needed for real (FlowGrid M2, LedgerX M2–M4, ForgeCI M2/M4) |
-| Double-entry accounting | [`18-projects/ledgerx/`](./18-projects/ledgerx/) teaches the accounting model before M1 |
-| Client-library (SDK) design | [`18-projects/flagforge/`](./18-projects/flagforge/) M3 |
-| Failure engineering as a discipline | Every project has a `failure-engineering.md`: reproduce → observe → inspect logs → diagnose → fix/design around → regression test |
-| Real benchmarking methodology | Every project has a `docs-and-resume.md` with a measurement protocol; [`PROJECT_SELECTION.md`](./PROJECT_SELECTION.md) explains how measured results become bullets |
-| Behavioral interviews and the career-gap question | [`16-interview-prep/behavioral.md`](./16-interview-prep/behavioral.md), story bank from Week 8 |
-
-### 2.3 Duplication (resolved)
-
-| Overlap | Resolution |
+| Topic | Where to look |
 |---|---|
 | `RESUME_TECH_DEFENSE.md` vs `17-resume-tech-defense/` | Root = method, readiness matrix, drill routine. Folder = one deep file per technology. |
 | `PROJECTS.md` vs `18-projects/` | Root = overview, order, scope tiers, timeline. Folder = full specs (5 files per project). |
@@ -105,23 +73,12 @@ technologies and gaps against real interview expectations. Findings and fixes:
 | Auth in Spring vs React | `05-spring-boot/05-security-jwt.md` owns server side; `08-react/04-api-integration-auth.md` owns client side. |
 | Queues in ForgeCI vs system design | ForgeCI spec owns the implementation; `15-system-design/scalability.md` owns the concept and links to it. |
 
-### 2.4 Weighting (fixed)
+### 2.2 What gets the most time
 
 - **Project engineering is the largest block (25–30 h/week)** because the projects are the evidence.
 - **DSA is continuous (6–8 h/week)** from Week 1 to Week 26 — never "done".
 - **CSS ≈ 3 h total, C++ ≈ 4 h, MySQL ≈ 2 h as a diff against Postgres, AWS capped at IAM/EC2/S3/RDS/CloudWatch (+ SQS considered for ForgeCI, ElastiCache only if cheaper than Redis-on-EC2).**
 - No Kafka, no Kubernetes, no microservices-for-their-own-sake. Each project has one technical identity.
-
-### 2.5 Gaps between learning and interview expectations (closed)
-
-| Interview expectation | Trained by |
-|---|---|
-| Solve 1–2 problems in 70–120 min on HackerRank/CodeSignal-style platforms | [`OA_PREP.md`](./OA_PREP.md), simulations weekly from Week 17 |
-| Talk while coding; clarify; take hints | [`16-interview-prep/coding-interview-method.md`](./16-interview-prep/coding-interview-method.md), weekly from Week 5 |
-| 10–15 minute project deep-dive without notes | `interview-questions.md` in each project + [`16-interview-prep/project-deep-dive.md`](./16-interview-prep/project-deep-dive.md), rehearsed after every project |
-| Résumé-driven probing | [`RESUME_INTERVIEW_QUESTIONS.md`](./RESUME_INTERVIEW_QUESTIONS.md) + [`17-resume-tech-defense/`](./17-resume-tech-defense/) weekly from Week 8 |
-| Debug an unfamiliar repository | [`21-debugging-code-reading/`](./21-debugging-code-reading/) from Week 13 |
-| Junior-level system design | [`15-system-design/`](./15-system-design/) — the four projects *are* the design problems |
 
 ---
 
